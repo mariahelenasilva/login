@@ -7,11 +7,11 @@ function App() {
   const [mensagem, setMensagem] = useState(null); // para mostrar mensagens
   const [sucesso, setSucesso] = useState(false);  // para mostrar sucesso
 
-  // Simulação de dados de login (mock)
-  const usuarioMock = {
-    email: 'teste@exemplo.com',
-    senha: '123456'
-  };
+  //teste
+  // const usuarioMock = {
+  //   email: 'teste@exemplo.com',
+  //   senha: '123456'
+  // };
 
   const handleSubmit = (e) => {
     e.preventDefault();
