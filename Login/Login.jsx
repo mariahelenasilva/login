@@ -22,18 +22,18 @@ function Login() {
                     />
                 </div>
                 <div className="form-group">
-                    <label htmlFor="password">Password:</label>
+                    <label htmlFor="senha">Senha:</label>
                     <input 
-                        type="password" 
-                        id="password" 
-                        name="password" 
+                        type="senha" 
+                        id="senha" 
+                        name="senha" 
                         required 
                         placeholder="Digite sua senha"
                     />
                 </div>
                 <button type="submit" className="login-button">Login</button>
                 <p className="signup-link">
-                    Don't have an account? <a href="/signup">Sign up</a>
+                    Você não tem conta? <a href="/signup">Cadastre-se</a>
                 </p>
             </form>
         </div>
