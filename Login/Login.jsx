@@ -33,7 +33,7 @@ function Login() {
                 </div>
                 <button type="submit" className="login-button">Login</button>
                 <p className="signup-link">
-                    Você não tem conta? <a href="/signup">Cadastre-se</a>
+                    Você não tem conta? <a href="/Cadastro">Cadastre-se</a>
                 </p>
             </form>
         </div>
